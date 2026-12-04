@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+# Secrets
+.env
+.env.*
+*.key
+# Raw runs and caches (large or sensitive); keep only summaries in experiments/results/
+experiments/raw/
+experiments/logs/
+data/retrieval_cache/
+data/private/
+# OS and editors
+.DS_Store
+.idea/
+.vscode/

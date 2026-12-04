@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Arabic Agent Safety: retrieval and multi-turn safety degradation in Arabic-language AI agents"
+type: software
+authors:
+  - family-names: Barmandah
+    given-names: Hassan
+    affiliation: "Umm Al-Qura University; NAMAA Community"
+license: MIT
+repository-code: "https://github.com/HasanBGit/arabic-agent-safety"
